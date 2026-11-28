@@ -1,0 +1,44 @@
+Python Inner Working
+
+1. Source code
+2. Lexing and Parsing
+    * Lexing (Tokenization): Breaks source code into tokens.
+    * Parsing :- Parser check Python's syntax and create AST(Abstaract Syntax Tree)
+3. Compilation :- After parsing, Python compile AST into Byte code.
+4. PVM(Python Virtual Machine):
+    - It's a software based CPU that read and exucutes Python Bytecode instruction one by one.
+    - It handle :- 
+        1) Memory Allocation
+        2) Function calls
+        3) Object creation
+        4) Exception Handling
+
+
+Byte code :- It is middle ground between source code and Machine code.
+             Portable - Can run on any system with python interpreter
+
+
+.pyc :- is a compiled Python bytecode cache file.
+        - it has major two types:-
+        1. header : Contains information used to identify and validate the cached bytecode.
+            It includes:
+                - Magic number: identifies the bytecode format/version.
+                - Cache validation information: helps determine whether the cache is still valid.
+        
+        2. Code object
+            Contains compiled information such as:
+                - Bytecode instructions.
+                - Constants.
+                - Variable names.
+                - Function code objects.
+                - Other execution metadata.
+
+Python normally caches imported modules, not every script you execute.
+
+calculater.cpython-314.pyc 
+
+__pycache__ :- Python normally stores cached bytecode files for imported modules in this Directory.
+
+Python :- is a programming language.
+
+CPython :- is an implementation of python language, written primarily in C.
