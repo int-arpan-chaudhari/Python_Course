@@ -1,0 +1,15 @@
+Garbage collection:- is an automatic memory management process that identifies and frees up memory occupied by objects your program is no longer using.
+
+Python relies on two main mechanisms working together to manage memory.
+
+1. Reference Counting:- 
+    Every object keeps a hidden counter tracking how many variable, list, or other object currently point to it.
+
+    - count Increases
+    - count Decreases
+    - Immediate cleanup :- Object's Reference count drop to 0, GC Immediately delete the object and reclaims its memory
+                            Number and string object are not deleted Immediately b'cos thet store as cache.
+
+2. Generational Garbage collector (Handling Cycles):
+    If Object A -> Object B and Object B -> Object A, their Reference count will never drop to Zero .
+    To Clean up these loops, Python run a cyclic garbase collector
