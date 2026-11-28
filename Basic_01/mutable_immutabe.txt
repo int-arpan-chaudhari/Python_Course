@@ -1,0 +1,8 @@
+Mutable: Keeps the same memory address when modified
+        -> List, Set, Dictionary.
+
+
+
+Immutable: Creates a new object with a new memory address on change
+        -> Integer, Float, String, Boolean, Tuple, frozenset.
+    
